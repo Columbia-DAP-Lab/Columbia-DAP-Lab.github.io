@@ -55,6 +55,16 @@
       "wholink": "https://tap2k.org/"
     },
     {
+      "date": "2027-02-02",
+      "description": "AI agents are moving from demos into real work, and in 2027 the hard questions are about trust. Will the biggest failures come from bad data, or from agents escaping their sandboxes? Who checks the AI-generated output piling up in every organization? Can we secure agents with fundamental solutions we already know how to build?\n\nThis showcase brings industry and academic speakers together with the faculty and students of the Data, Agents and Processes Lab (DAPLab) at Columbia to share how to prevent the bad things agents can do and enable the productivity they promise: talks, a panel, and posters and demos.\n\nThe event is invite-only, for leaders from industry and government. See our past workshops.",
+      "image": "https://dutiful-turtle-748.convex.cloud/api/storage/a461b774-1cd5-4f97-b666-79acecaf33b4",
+      "link": "https://daplab.cs.columbia.edu/workshop/2027-02/",
+      "tag": "Workshop",
+      "time": "9:00AM - 4:30PM",
+      "title": "Trustworthy Agents for 2027",
+      "where": "Amazon, Times Square, NYC"
+    },
+    {
       "bio": "Neel Guha is a computer scientist and legal scholar who studies the implications of AI for the law. His research focuses on AI’s increasingly transformative impacts on the legal profession; the novel challenges AI poses for courts and regulators; and the use of AI for large-scale empirical analysis of the law.\n\nGuha’s work has been published in law reviews, academic journals, and peer-reviewed machine learning conferences, including Harvard Journal of Law & Technology, The New England Journal of Medicine, University of Pennsylvania Law Review, Proceedings of the National Academy of Sciences, NeurIPS, ICML, and ICLR. He has presented his work around the world and has received numerous awards for his papers, including the Carole Hafner Best Paper Award at the 2021 International Conference on Artificial Intelligence and Law. His research on AI evaluation has been widely adopted within the legal technology industry, and his early writing for frontier model adverse event reporting has been influential in contemporary AI policy.\n\nGuha completed a Ph.D. in computer science from Stanford University; a J.D. from Stanford Law School; and a M.S. in machine learning from Carnegie Mellon University. During law school he served as Senior Articles Editor for the Stanford Law Review.",
       "date": "2027-01-28",
       "description": "TBA",
@@ -75,6 +85,17 @@
       "title": "Spring 2027 Data Systems with and for Agents Course",
       "who": "Eugene Wu, Columbia University",
       "wholink": "https://eugenewu.net"
+    },
+    {
+      "bio": "Zishen Wan is an Assistant Professor at Columbia CS from 2026. His research focuses on computer architecture, with an emphasis on cross-stack co-design of systems, architectures, and silicon for AI, as well as AI for computing system design. His work has appeared in venues including ASPLOS, MICRO, HPCA, ISCA, ISSCC, DAC, and NeurIPS, and has been recognized with ACM SIGDA Outstanding Ph.D. Dissertation Award, Best Paper Awards at DAC, IEEE Micro Top Picks, First Place in the DAC Ph.D. Forum and ACM Student Research Competition, and recognition as an ML and Systems Rising Star.",
+      "date": "2026-12-15",
+      "description": "We will have a short talk and look back at the semester!\n\nCoding agents are now asked to design computer hardware, a demanding test of agent automation: a correct design is only the entry ticket, evaluations are slow, and a high score can hide a broken design. In this talk, I will first introduce ArchEval, a benchmark showing that today’s agents are better coders than architects, and then present three systems built against the failures it exposes, spanning architecture design space exploration, GPU kernel generation, and a self-improving team of agents to design AI accelerators. I will close with lessons for trustworthy agent automation for computer architecture and chip design.",
+      "role": "Assistant Professor",
+      "tag": "Seminar",
+      "time": "12PM",
+      "title": "Can AI Agents Be Computer Architects?",
+      "where": "453 CSB",
+      "who": "Zishen Wan, Columbia CS"
     },
     {
       "bio": "Jeong received her Ph.D. in Electrical and Computer Engineering from Carnegie Mellon University in 2020, where she developed information-theoretic approaches to reliable large-scale computing. She then joined Harvard University as a postdoctoral fellow (2020–2022), focusing on responsible machine learning and fairness in algorithmic decision-making. She is now an assistant professor at UC Santa Barbara and a visiting scholar at the Flatiron Institute, where her research focuses on AI for scientific discovery. She is the founding director of UCSB’s REAL AI Initiative and leads the AI effort for UCSB’s NSF-funded Programmable Cloud Laboratory, developing AI agents that can autonomously plan and execute scientific experiments. Her broader research aims to make AI a competent and trustworthy scientific collaborator by combining generative and agentic AI with foundational questions of reliability, safety, and responsible decision-making. Her work has been recognized with the NSF CAREER Award, Google Research Grant, JPMorgan Chase Faculty Research Grant, Amazon Research Award, and Hellman Fellowship.",
