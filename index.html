@@ -55,13 +55,13 @@ and "now" is the build date.
 {%- if build_date <= '2027-02-02' %}
 <aside class="section home-workshop" aria-label="Upcoming workshop">
   <div class="hw-main">
-    <p class="hw-kicker">DAPLab Showcase<span class="hw-kicker-date"> &middot; Feb 2, 2027</span></p>
+    <p class="hw-kicker">DAPLab Workshop<span class="hw-kicker-date"> &middot; Feb 2, 2027 &middot; 9am&ndash;4:30pm</span></p>
     <h2 class="hw-title">Trustworthy Agents for 2027</h2>
     <a class="hw-btn" href="{{ '/workshop/2027-02/' | relative_url }}">Learn more &rarr;</a>
   </div>
   <div class="hw-side">
     <dl class="hw-facts">
-      <div><dt>When</dt><dd>Feb 2, 2027</dd></div>
+      <div><dt>When</dt><dd>Feb 2, 2027<span class="hw-time">9:00am &ndash; 4:30pm</span></dd></div>
       <div class="hw-where"><dt>Where</dt><dd>Amazon, Times Square, NYC</dd></div>
     </dl>
     <p class="hw-contact">Invite only. To attend, email <a href="mailto:chilton@cs.columbia.edu?subject=DAPLab%20Showcase%202027">chilton@cs.columbia.edu</a></p>
@@ -210,6 +210,7 @@ and "now" is the build date.
 .hw-facts > div { border-top: 2px solid var(--hw-navy); padding: 0.5rem 0 0.6rem; }
 .hw-facts dt { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
 .hw-facts dd { margin: 0; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.015em; }
+.hw-time { display: block; font-size: 0.95rem; font-weight: 600; letter-spacing: 0; }
 .hw-contact { margin: 0; font-size: 0.86rem; line-height: 1.45; }
 .hw-contact a { color: var(--hw-navy); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
