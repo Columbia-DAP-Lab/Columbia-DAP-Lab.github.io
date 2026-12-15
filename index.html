@@ -47,6 +47,28 @@ layout: default
 </aside>
 {%- endif %}
 
+{%- comment -%}
+Workshop banner. It hides itself after the event: the site rebuilds daily,
+and "now" is the build date.
+{%- endcomment -%}
+{% assign build_date = 'now' | date: "%Y-%m-%d" %}
+{%- if build_date <= '2027-02-02' %}
+<aside class="section home-workshop" aria-label="Upcoming workshop">
+  <div class="hw-main">
+    <p class="hw-kicker">DAPLab Showcase<span class="hw-kicker-date"> &middot; Feb 2, 2027</span></p>
+    <h2 class="hw-title">Trustworthy Agents for 2027</h2>
+    <a class="hw-btn" href="{{ '/workshop/2027-02/' | relative_url }}">Learn more &rarr;</a>
+  </div>
+  <div class="hw-side">
+    <dl class="hw-facts">
+      <div><dt>When</dt><dd>Feb 2, 2027</dd></div>
+      <div class="hw-where"><dt>Where</dt><dd>Amazon, Times Square, NYC</dd></div>
+    </dl>
+    <p class="hw-contact">Invite only. To attend, email <a href="mailto:chilton@cs.columbia.edu?subject=DAPLab%20Showcase%202027">chilton@cs.columbia.edu</a></p>
+  </div>
+</aside>
+{%- endif %}
+
 <div class="section home-columns">
   <section>
     <div class="section-header">
@@ -171,6 +193,26 @@ layout: default
 }
 .home-notice p { margin: 0; }
 
+.home-workshop {
+  --hw-navy: #0a2240;  /* Columbia navy, as on the workshop page */
+  --hw-pale: #b9d9eb;  /* Columbia blue */
+  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  padding: 0; border-radius: var(--dap-radius); overflow: hidden;
+}
+.hw-main { background: var(--hw-navy); color: #fff; padding: 2rem 2.25rem; }
+.hw-kicker { margin: 0 0 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--hw-pale); }
+.hw-title { margin: 0 0 1.4rem; font-size: 2.2rem; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; color: #fff; }
+.hw-kicker-date { display: none; }
+.hw-btn { display: inline-block; padding: 0.65rem 1.2rem; background: var(--hw-pale); color: var(--hw-navy); font-weight: 700; }
+.hw-btn:hover { background: #fff; color: var(--hw-navy); text-decoration: none; }
+.hw-side { background: var(--hw-pale); color: var(--hw-navy); padding: 1.5rem 2rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+.hw-facts { margin: 0; }
+.hw-facts > div { border-top: 2px solid var(--hw-navy); padding: 0.5rem 0 0.6rem; }
+.hw-facts dt { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.hw-facts dd { margin: 0; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.015em; }
+.hw-contact { margin: 0; font-size: 0.86rem; line-height: 1.45; }
+.hw-contact a { color: var(--hw-navy); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
 .home-columns { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; }
 .home-columns .section-header { border-bottom: 1px solid var(--dap-rule); padding-bottom: 0.6rem; }
 .home-columns .section-title { font-size: 1.1rem; }
@@ -198,5 +240,11 @@ layout: default
   .home-logo { width: 140px; }
   .home-columns { grid-template-columns: 1fr; }
   .home-title { font-size: 1.6rem; }
+  .home-workshop { grid-template-columns: 1fr; }
+  .hw-main { padding: 1.4rem 1.25rem; }
+  .hw-title { font-size: 1.6rem; margin-bottom: 1rem; }
+  .hw-side { padding: 0.9rem 1.25rem; }
+  .hw-facts { display: none; }
+  .hw-kicker-date { display: inline; }
 }
 </style>
