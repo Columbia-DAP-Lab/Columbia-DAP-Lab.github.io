@@ -54,20 +54,17 @@ and "now" is the build date.
 {% assign build_date = 'now' | date: "%Y-%m-%d" %}
 {%- if build_date <= '2027-02-02' %}
 <aside class="section home-workshop" aria-label="Upcoming workshop">
-  <div class="home-workshop-date" aria-hidden="true">
-    <span class="hw-month">Feb</span>
-    <span class="hw-day">2</span>
-    <span class="hw-year">2027</span>
-  </div>
-  <div class="home-workshop-body">
-    <p class="hw-eyebrow">DAPLab Showcase &middot; Invite only</p>
-    <h2 class="hw-title"><a href="{{ '/workshop/2027-02/' | relative_url }}">Trustworthy Agents for 2027</a></h2>
-    <p class="hw-lede">How do we stop AI agents from doing bad things, and get them doing good work? A day of talks, an industry panel, and student demos.</p>
-    <p class="hw-meta">Tuesday, February 2, 2027 &middot; Amazon, Times Square, NYC &middot; 9:00am&ndash;4:30pm</p>
-  </div>
-  <div class="home-workshop-actions">
+  <div class="hw-main">
+    <p class="hw-kicker">DAPLab Showcase<span class="hw-kicker-date"> &middot; Feb 2, 2027</span></p>
+    <h2 class="hw-title">Trustworthy Agents for 2027</h2>
     <a class="hw-btn" href="{{ '/workshop/2027-02/' | relative_url }}">Learn more &rarr;</a>
-    <p class="hw-contact">Interested in attending?<br>Email <a href="mailto:chilton@cs.columbia.edu?subject=DAPLab%20Showcase%202027">chilton@cs.columbia.edu</a></p>
+  </div>
+  <div class="hw-side">
+    <dl class="hw-facts">
+      <div><dt>When</dt><dd>Feb 2, 2027</dd></div>
+      <div class="hw-where"><dt>Where</dt><dd>Amazon, Times Square, NYC</dd></div>
+    </dl>
+    <p class="hw-contact">Invite only. To attend, email <a href="mailto:chilton@cs.columbia.edu?subject=DAPLab%20Showcase%202027">chilton@cs.columbia.edu</a></p>
   </div>
 </aside>
 {%- endif %}
@@ -197,40 +194,24 @@ and "now" is the build date.
 .home-notice p { margin: 0; }
 
 .home-workshop {
-  position: relative; overflow: hidden;
-  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1.75rem; align-items: center;
-  padding: 1.75rem 2rem; border-radius: 14px; color: #fff;
-  background:
-    radial-gradient(60% 140% at 100% 0%, rgba(155, 203, 235, 0.45), transparent 60%),
-    radial-gradient(40% 120% at 0% 100%, rgba(29, 79, 145, 0.9), transparent 70%),
-    var(--dap-navy);
-  box-shadow: 0 12px 32px rgba(1, 33, 105, 0.22);
+  --hw-navy: #0a2240;  /* Columbia navy, as on the workshop page */
+  --hw-pale: #b9d9eb;  /* Columbia blue */
+  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  padding: 0; border-radius: var(--dap-radius); overflow: hidden;
 }
-.home-workshop-date {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  width: 104px; padding: 0.7rem 0 0.8rem; border-radius: 10px; background: #fff; color: var(--dap-navy);
-  line-height: 1; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
-}
-.hw-month { font-size: 0.85rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #1d4f91; }
-.hw-day { font-size: 3rem; font-weight: 800; letter-spacing: -0.04em; margin: 0.15rem 0 0.2rem; }
-.hw-year { font-size: 0.8rem; font-weight: 700; color: var(--dap-muted); }
-.hw-eyebrow {
-  display: inline-block; margin: 0 0 0.55rem; padding: 0.2rem 0.65rem; border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.25);
-  font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #cfe3f3;
-}
-.hw-title { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.025em; margin: 0 0 0.45rem; color: #fff; }
-.hw-title a, .hw-title a:hover { color: #fff; text-decoration: none; }
-.hw-lede { margin: 0 0 0.45rem; color: #dbe7f4; max-width: 34rem; }
-.hw-meta { margin: 0; font-size: 0.88rem; font-weight: 600; color: #a9c8e6; }
-.home-workshop-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; }
-.hw-btn {
-  display: inline-block; padding: 0.7rem 1.3rem; border-radius: 8px; background: #fff; color: var(--dap-navy);
-  font-weight: 700; white-space: nowrap; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-}
-.hw-btn:hover { background: #e8f1fa; color: var(--dap-navy); text-decoration: none; }
-.hw-contact { margin: 0; font-size: 0.84rem; line-height: 1.45; color: #cfe0f1; }
-.hw-contact a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.hw-main { background: var(--hw-navy); color: #fff; padding: 2rem 2.25rem; }
+.hw-kicker { margin: 0 0 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--hw-pale); }
+.hw-title { margin: 0 0 1.4rem; font-size: 2.2rem; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; color: #fff; }
+.hw-kicker-date { display: none; }
+.hw-btn { display: inline-block; padding: 0.65rem 1.2rem; background: var(--hw-pale); color: var(--hw-navy); font-weight: 700; }
+.hw-btn:hover { background: #fff; color: var(--hw-navy); text-decoration: none; }
+.hw-side { background: var(--hw-pale); color: var(--hw-navy); padding: 1.5rem 2rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+.hw-facts { margin: 0; }
+.hw-facts > div { border-top: 2px solid var(--hw-navy); padding: 0.5rem 0 0.6rem; }
+.hw-facts dt { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.hw-facts dd { margin: 0; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.015em; }
+.hw-contact { margin: 0; font-size: 0.86rem; line-height: 1.45; }
+.hw-contact a { color: var(--hw-navy); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
 .home-columns { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; }
 .home-columns .section-header { border-bottom: 1px solid var(--dap-rule); padding-bottom: 0.6rem; }
@@ -251,8 +232,6 @@ and "now" is the build date.
 .partner-logo-compact { height: 26px; }
 
 @media (max-width: 991.98px) {
-  .home-workshop { grid-template-columns: auto minmax(0, 1fr); }
-  .home-workshop-actions { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
   .home-columns { grid-template-columns: 1fr 1fr; }
   .home-columns > :first-child { grid-column: 1 / -1; }
 }
@@ -261,11 +240,11 @@ and "now" is the build date.
   .home-logo { width: 140px; }
   .home-columns { grid-template-columns: 1fr; }
   .home-title { font-size: 1.6rem; }
-  .home-workshop { grid-template-columns: 1fr; gap: 1.1rem; padding: 1.4rem 1.25rem; }
-  .home-workshop-date { flex-direction: row; gap: 0.4rem; width: auto; align-self: start; justify-self: start; padding: 0.45rem 0.8rem; }
-  .hw-day { font-size: 1.1rem; margin: 0; letter-spacing: 0; }
-  .hw-month, .hw-year { font-size: 0.85rem; }
-  .home-workshop-actions { grid-column: auto; }
-  .hw-title { font-size: 1.5rem; }
+  .home-workshop { grid-template-columns: 1fr; }
+  .hw-main { padding: 1.4rem 1.25rem; }
+  .hw-title { font-size: 1.6rem; margin-bottom: 1rem; }
+  .hw-side { padding: 0.9rem 1.25rem; }
+  .hw-facts { display: none; }
+  .hw-kicker-date { display: inline; }
 }
 </style>
