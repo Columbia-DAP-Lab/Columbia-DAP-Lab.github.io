@@ -61,7 +61,7 @@
       "link": "https://daplab.cs.columbia.edu/workshop/2027-02/",
       "tag": "Workshop",
       "time": "9:00AM - 4:30PM",
-      "title": "Trustworthy Agents for 2027",
+      "title": "Workshop: Trustworthy Agents for 2027",
       "where": "Amazon, Times Square, NYC"
     },
     {
@@ -869,6 +869,39 @@
   ],
   "publications": [
     {
+      "authors": "Yun-Yun Tsai, Renjie Li, Ming Yin, Xuyang Zhao, Duo Ding, Junfeng Yang",
+      "conf": "arXiV 2026",
+      "pub_date": "2026-12-15",
+      "tags": [
+        "ai"
+      ],
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334v1"
+    },
+    {
+      "authors": "Haonan Wang, Jiaxiang Liu, Elaine Ang, Tiancheng Ge, Wanting You, Austin Senna Wijaya, Reya Vir, Tianle Zhou, Mihir Agarwal, Yusen Zhang, Eugene Wu",
+      "conf": "NeurIPS 2026",
+      "pub_date": "2026-12-06",
+      "tags": [
+        "ai",
+        "bench",
+        "db"
+      ],
+      "title": "Be CARE-ful with Text-to-SQL Benchmarks",
+      "url": "https://openreview.net/forum?id=EF3uDjMiF1"
+    },
+    {
+      "authors": "Hanxiao Jiang, Chenhao Hong, Qinxi Yu, Yuwen Gong, Shenlong Wang, Yunzhu Li",
+      "conf": "arXiv 2026",
+      "pub_date": "2026-11-30",
+      "tags": [
+        "ai",
+        "robotics"
+      ],
+      "title": "Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations",
+      "url": "https://arxiv.org/abs/2611.40331"
+    },
+    {
       "authors": "Tiancheng Ge, Jiakai Xu, Zhou Yu, Eugene Wu, Kostis Kaffes",
       "conf": "Agent Evaluation Science Symposium (AgentEvalSci'26)",
       "pub_date": "2026-11-20",
@@ -881,6 +914,29 @@
       "url": "https://www.cs.columbia.edu/~alexxu/uploads/agentevalsci2026_terminaltask.pdf"
     },
     {
+      "authors": "Jinjun Peng, Weiliang Zhao, Baishakhi Ray, Zhou Yu, Junfeng Yang",
+      "conf": "arXiv 2026",
+      "pub_date": "2026-11-17",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "title": "Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers",
+      "url": "https://arxiv.org/abs/2611.23427"
+    },
+    {
+      "authors": "Riya Sahni, Aryan Kaul, Anushka Bhatnagar, Xuanming Billy Zhang, Vivian Liu, Reya Vir, Lydia Chilton",
+      "conf": "arXiv 2026",
+      "pub_date": "2026-11-12",
+      "tags": [
+        "hac",
+        "hci",
+        "vis"
+      ],
+      "title": "Rasoi: Visual Diffs for Evaluating Structural Changes Made by Coding Agents",
+      "url": "https://arxiv.org/abs/2611.16293"
+    },
+    {
       "authors": "Chenhao Hong, Jiakai Xu, Kaushiki Singh, Yusen Zhang, Eugene Wu",
       "conf": "arXiv",
       "pub_date": "2026-10-30",
@@ -889,6 +945,17 @@
       ],
       "title": "CIRCE Divines LLM Task Complexity from Constraint Structure",
       "url": "https://arxiv.org/abs/2610.41089"
+    },
+    {
+      "authors": "Riya Sahni, Christine Dierk, Lydia Chilton, Eunyee Koh, Doga Dogan, Tongyu Zhou",
+      "conf": "arXiv 2026",
+      "pub_date": "2026-10-27",
+      "tags": [
+        "hac",
+        "hci"
+      ],
+      "title": "Who Shaped What? Untangling Human and AI Creative Contributions Through Spatial Provenance in Image Editing",
+      "url": "https://arxiv.org/abs/2610.37469"
     },
     {
       "authors": "Charlie Summers, Zhuo Zhang, Oliver Kennedy, Eugene Wu",
@@ -950,6 +1017,19 @@
       "url": "https://arxiv.org/abs/2610.26676"
     },
     {
+      "authors": "Xuanming Billy Zhang, Amir H. Rezaeian, Miguel Ballesteros, Weiyi Sun, Werner Geyer, Lydia Chilton, Zhou Yu, Yassine Benajiba, Dan Roth",
+      "conf": "arXiv 2026",
+      "pub_date": "2026-10-17",
+      "tags": [
+        "ai",
+        "hac",
+        "attention",
+        "llm"
+      ],
+      "title": "Ask Less, Ask Better: Allocating User Attention in Proactive LLM Agents with Interruption Budgets",
+      "url": "https://arxiv.org/abs/2610.24411"
+    },
+    {
       "authors": "Jiakai Xu, Tiancheng Ge, Tujie Guan, Yusheng Li, Rohan Timmaraju, Eugene Wu, Kostis Kaffes",
       "conf": "arXiv",
       "pub_date": "2026-10-15",
@@ -1008,6 +1088,17 @@
       ],
       "title": "WebUIProof: Benchmarking WebUI Code Generators with UI-Agent Execution Harness",
       "url": "https://arxiv.org/abs/2610.02617"
+    },
+    {
+      "authors": "Shuang Xie, Yunan Lu, Han Li, Lingyun Wang",
+      "conf": "REALM at EMNLP 2026",
+      "pub_date": "2026-10-01",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "title": "EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems",
+      "url": "https://aclanthology.org/2026.realm-1.57/"
     },
     {
       "authors": "Jiakai Xu, Tianle Zhou, Georgios Liargkovas, Danielle Gillai, Ruizhe Fu, Patrick Shen, Eugene Wu, Kostis Kaffes",
@@ -1351,6 +1442,17 @@
       ],
       "title": "VISTA: A Versatile Interactive User Simulation Toolkit for Agent Evaluation",
       "url": "https://arxiv.org/abs/2606.11079"
+    },
+    {
+      "authors": "Xuhai Orson Xu, Fangyu Wu, Mengyuan Millie Wu, Zhihan Jiang",
+      "conf": "arXiv 2026",
+      "pub_date": "2026-06-03",
+      "tags": [
+        "ai",
+        "bench"
+      ],
+      "title": "Agents' Last Exam",
+      "url": "https://arxiv.org/abs/2606.05405"
     },
     {
       "authors": "Baolin Peng, Wenlin Yao, Qianhui Wu, Hao Cheng, Xiao Yu, Rui Yang, Tao Ge, Alessandro Sordoni, Xingdi Yuan, Yelong Shen, Pengcheng He, Tong Zhang, Zhou Yu, Jianfeng Gao",
