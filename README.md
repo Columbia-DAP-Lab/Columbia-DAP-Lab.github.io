@@ -316,9 +316,11 @@ docker compose up --build --no-cache
 ```
 
 
-### Live mode
+### Live mode (off)
 
-Public pages show the other visitors on the same page: a cursor with a random emoji
+Live mode is turned off because it used too much of the Convex plan: the layout no
+longer loads `files/js/presence.js`, the sweep cron is gone, and `ENABLED` in
+`convex/presence.ts` is `false`. When it was on, public pages showed the other visitors on the same page: a cursor with a random emoji
 for each, a circle that clicks where they click, and, while they drag, a pressed cursor
 with a dashed line from where the drag began.
 A **Multiplayer on · N** pill in the upper right turns it off ("Multiplayer off"), and

@@ -13,6 +13,14 @@ import { internalMutation, mutation, query } from "./_generated/server";
  * at most MAX_PER_PAGE cursors. A cron (sweep) removes rows older than a minute.
  */
 
+/**
+ * Live mode is off: it used too much of the Convex plan. The site no longer
+ * loads presence.js, and pages still open from before get nothing back here
+ * and write nothing. Set to true (and restore the script tag in
+ * _layouts/default.html and the cron in crons.ts) to bring it back.
+ */
+const ENABLED = false;
+
 /** A tab writes at most this often; the page sends about every 120 ms while the mouse moves. */
 const MIN_INTERVAL_MS = 60;
 const MAX_PER_PAGE = 40;
@@ -59,7 +67,7 @@ export const move = mutation({
   returns: v.number(),
   handler: async (ctx, args) => {
     const now = Date.now();
-    if (!SESSION.test(args.sessionId) || !validPage(args.page)) return now;
+    if (!ENABLED || !SESSION.test(args.sessionId) || !validPage(args.page)) return now;
     const moved = args.x !== undefined && args.y !== undefined && Number.isFinite(args.x) && Number.isFinite(args.y);
     const existing = await ctx.db
       .query("cursors")
@@ -94,7 +102,7 @@ export const click = mutation({
   args: point,
   returns: v.null(),
   handler: async (ctx, args) => {
-    if (!SESSION.test(args.sessionId) || !validPage(args.page) || !Number.isFinite(args.x) || !Number.isFinite(args.y)) {
+    if (!ENABLED || !SESSION.test(args.sessionId) || !validPage(args.page) || !Number.isFinite(args.x) || !Number.isFinite(args.y)) {
       return null;
     }
     const now = Date.now();
@@ -145,6 +153,7 @@ export const here = query({
     clicks: v.array(v.object({ id: v.string(), sessionId: v.string(), color: v.string(), x: v.number(), y: v.number(), at: v.number() })),
   }),
   handler: async (ctx, args) => {
+    if (!ENABLED) return { cursors: [], clicks: [] };
     // Newest first, so a page past its cap shows its most active cursors.
     const cursors = await ctx.db
       .query("cursors")
