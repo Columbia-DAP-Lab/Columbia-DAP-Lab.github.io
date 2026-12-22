@@ -79,6 +79,16 @@
 .post-prose h3 { font: 700 10pt/1.4 var(--serif); letter-spacing: 0.06em; text-transform: uppercase; color: #15191b; margin-top: 34px; margin-bottom: 10px; }
 .post-prose h4 { font: 700 1em/1.4 var(--serif); letter-spacing: 0; color: #15191b; margin-top: 24px; margin-bottom: 6px; }
 
+/*
+ * Paper roundups (article_class: paper-roundup): each paper sits under a question
+ * as its h3, followed by a bold linked title. The small-capitals h3 reads as one
+ * more bold line there, so it becomes a larger sentence-case heading, and each
+ * h2 section opens with a rule to keep the two levels apart.
+ */
+.paper-roundup .post-prose h2 { border-top: 1px solid var(--rule); padding-top: 28px; margin-top: 56px; }
+.paper-roundup .post-prose h2 + h3 { margin-top: 20px; }
+.paper-roundup .post-prose h3 { font: 500 14.5pt/1.3 var(--serif); letter-spacing: -0.01em; text-transform: none; color: var(--ink); margin-top: 40px; margin-bottom: 12px; }
+
 .post-prose ul, .post-prose ol { padding-left: 1.4em; margin-top: 0; margin-bottom: 18px; }
 .post-prose li + li { margin-top: 0.35em; }
 .post-prose li > ul, .post-prose li > ol { margin-top: 0.35em; margin-bottom: 0; }
