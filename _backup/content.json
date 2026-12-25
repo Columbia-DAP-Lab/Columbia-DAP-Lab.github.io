@@ -2371,6 +2371,18 @@
   ],
   "people": [
     {
+      "category": "Alum",
+      "homepage": "https://vivian-liu.com/",
+      "image": "https://dutiful-turtle-748.convex.cloud/api/storage/d2b95c16-48fc-4fa9-a701-4053fb39670a",
+      "name": "Vivian Liu"
+    },
+    {
+      "category": "Alum",
+      "homepage": "https://saeyoungrho.com/",
+      "image": "https://dutiful-turtle-748.convex.cloud/api/storage/07213553-c65b-449c-8929-41f149660ad8",
+      "name": "Saeyoung Rho"
+    },
+    {
       "bio": "World leader in probabilistic ML. 10-year test of time awards at top ML conferences,  including NeurIPS and ICML. Numerous awards including the AAAI John McCarthy award,  Allen Newell Award, ACM Prize in Computing, Guggenheim Fellow, and Sloan Fellowship.",
       "category": "Faculty",
       "field": [
@@ -2657,11 +2669,6 @@
     },
     {
       "category": "PhD",
-      "image": "https://dutiful-turtle-748.convex.cloud/api/storage/6732636b-3a2f-4ed8-9b22-987105f00dd5",
-      "name": "Yuhang Wu"
-    },
-    {
-      "category": "PhD",
       "homepage": "https://jerrrrryl.github.io/",
       "image": "https://dutiful-turtle-748.convex.cloud/api/storage/e34ac7dc-ab7f-40e5-9b22-57c09014c307",
       "name": "Jiaxiang Jerry Liu"
@@ -2722,12 +2729,6 @@
     },
     {
       "category": "PhD",
-      "homepage": "https://vivian-liu.com/",
-      "image": "https://dutiful-turtle-748.convex.cloud/api/storage/d2b95c16-48fc-4fa9-a701-4053fb39670a",
-      "name": "Vivian Liu"
-    },
-    {
-      "category": "PhD",
       "homepage": "https://iamtaolong.github.io/",
       "image": "https://dutiful-turtle-748.convex.cloud/api/storage/15ed8e1b-22ce-4acc-bda7-b0bd99d678d3",
       "name": "Tao Long"
@@ -2767,12 +2768,6 @@
       "homepage": "https://www.linkedin.com/in/jinhui-liu-ai/",
       "image": "https://dutiful-turtle-748.convex.cloud/api/storage/fe275fef-d841-465f-8322-aaf7d17d1aee",
       "name": "Jinhui Liu"
-    },
-    {
-      "category": "PhD",
-      "homepage": "https://saeyoungrho.com/",
-      "image": "https://dutiful-turtle-748.convex.cloud/api/storage/07213553-c65b-449c-8929-41f149660ad8",
-      "name": "Saeyoung Rho"
     },
     {
       "category": "PhD",
